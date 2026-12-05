@@ -38,12 +38,12 @@
 ## 📊 Estatísticas no GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
+  <img width="90%" src="https://streak-stats.demolab.com?user=kaynagabriel&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+  <img src="https://komarev.com/ghpvc/?username=kaynagabriel&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=2F81F7&style=for-the-badge" alt="Visualizações do perfil" />
+  <img src="https://img.shields.io/github/followers/kaynagabriel?label=Seguidores&style=for-the-badge&logo=github&color=2F81F7" alt="Seguidores" />
 </p>
 
 ---
